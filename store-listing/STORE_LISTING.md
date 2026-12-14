@@ -48,6 +48,7 @@ Print every student's grade report in a Moodle™ course at once, one student pe
 | Field | File | Size |
 | --- | --- | --- |
 | Store icon | `store-icon-128x128.png` | 128 x 128 (96 px artwork with 16 px transparent padding) |
+| Screenshot 0 (title card, upload first) | `screenshot-0-title-1280x800.png` | 1280 x 800 |
 | Screenshot 1 | `screenshot-1-popup-1280x800.png` | 1280 x 800 |
 | Screenshot 2 | `screenshot-2-pages-1280x800.png` | 1280 x 800 |
 | Small promo tile | `promo-small-440x280.png` | 440 x 280 |
