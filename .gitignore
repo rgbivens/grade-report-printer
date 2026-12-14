@@ -1,0 +1,5 @@
+*.zip
+.DS_Store
+# Never commit saved Moodle pages or real reports (student data)
+*.pdf
+saved-pages/

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Grade Report Printer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Grade Report Printer</h1>
+  <p id="hint">Open any page in a course, then click Print reports.</p>
+
+  <label class="option">
+    <input type="checkbox" id="duplex" checked>
+    <span>Add blank pages for double-sided printing<br>
+      <small>Every student starts on a front page.</small></span>
+  </label>
+
+  <button id="print" class="primary">Print reports</button>
+
+  <p class="wait">This can take a few minutes, depending on how many students are in the course. Keep the tab open; you can close this popup.</p>
+
+  <p id="status" role="status"></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

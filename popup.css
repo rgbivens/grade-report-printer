@@ -1,0 +1,75 @@
+body {
+  width: 280px;
+  margin: 0;
+  padding: 14px 16px 16px;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1d2125;
+}
+
+h1 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 0 0 8px;
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid #8f959e;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #0f6cbf;
+  border-color: #0f6cbf;
+  color: #fff;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+#status {
+  min-height: 1.4em;
+  margin: 6px 0 0;
+  color: #444;
+}
+
+#status.error {
+  color: #ca3120;
+}
+
+.option {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 0 0 12px;
+  cursor: pointer;
+}
+
+.option input {
+  margin-top: 2px;
+}
+
+.option small {
+  color: #6a737b;
+}
+
+.wait {
+  margin: 4px 0 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fcefdc;
+  color: #6b4a0e;
+  font-size: 12px;
+}
